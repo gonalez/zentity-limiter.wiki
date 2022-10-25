@@ -13,4 +13,4 @@ It allows you to limit the maximum amount of entities in farms, it starts analyz
 
 ## What is ZFarm Limiter for?
 
-ZFarm Limiter aims for solving a common problem, on servers where mob farms are often used: `Entity Cramming`, This is one of the main causes of server lag, as it is possible for many entities to be crowded into a particular location and not be distributed at all.
+ZFarm Limiter aims for solving a common problem on servers where mob farms are often used: `Entity Cramming`, This is one of the main causes of server lag, as it is possible for many entities to be crowded into a particular location and not be distributed at all.
