@@ -1,6 +1,28 @@
 ## Contents
 
+1. <a href="#config">Configuration</a>
 1. <a href="#rules">Rules</a>
+
+<a name="config" />
+
+## Configuration
+
+### Checking
+
+Values ​​intended for checking entities:
+
+#### Type
+
+How the entities should be checked?
+
+| Name | Description |
+| --- | --- |
+| `EVENT` | Checks when a new entity spawns (CreatureSpawnEvent) |
+| `INTERVAL` | Checks for all entities in the rule world every x interval |
+
+#### Interval
+
+Every how often we should check entities?, this is in seconds and is only used if the checking type is `INTERVAL`.
 
 <a name="rules" />
 
