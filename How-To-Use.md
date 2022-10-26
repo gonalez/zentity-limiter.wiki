@@ -22,7 +22,7 @@ How the entities should be checked?
 
 #### Interval
 
-Every how often we should check entities?, this is in seconds and is only used if the checking type is `INTERVAL`.
+Every how often we should check entities (in seconds), only used if the checking type is `INTERVAL`.
 
 <a name="rules" />
 
