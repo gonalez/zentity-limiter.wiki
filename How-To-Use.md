@@ -62,7 +62,7 @@ The exclusions that we can add to the entities, such as if it is tamed or more, 
 
 ## Options
 
-Extra values ​​that can be enabled for extra functionality when checking entities, i.e checking if an entity has a name, is tamed or more, by default the plugin incorporates the folowing options that users can use:
+Extra values ​​that can be enabled for extra functionality when checking entities, i.e checking if an entity has a name, if is tamed, etc. By default the plugin incorporates the following options that users can use:
 
 | Option Name | Type | Description |
 | --- | --- | --- |
